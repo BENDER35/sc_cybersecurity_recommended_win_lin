@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+c484a9d07a3f2552a011a707d98450b515ff9920d090b864b3a76988216c9538  sc_cybersecurity_recommended_win_lin_v1.0.0.zip
+8d982f7ff1c36a8182af840d530f8e332fbb7c7e5898e0bfc8b57f370f8a5d2b  install_cybersecurity_recommended.ps1
